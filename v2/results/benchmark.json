@@ -1,0 +1,287 @@
+{
+  "images": 1610,
+  "duplicate_images": 0,
+  "cut": [
+    0.43,
+    0.38
+  ],
+  "metrics": {
+    "coco": {
+      "precision": 77.826,
+      "recall": 9.055,
+      "f1": 16.222,
+      "small_recall": 1.702,
+      "person_recall": 3.703,
+      "vehicle_recall": 12.77,
+      "tp": 6051,
+      "fp": 1724,
+      "gt": 66826,
+      "small_tp": 755,
+      "small_gt": 44369,
+      "person_tp": 1014,
+      "person_gt": 27382,
+      "vehicle_tp": 5037,
+      "vehicle_gt": 39444,
+      "ignored": 35,
+      "fn": 60775.0,
+      "errors": 62499.0
+    },
+    "aerial": {
+      "precision": 61.879,
+      "recall": 31.438,
+      "f1": 41.694,
+      "small_recall": 14.321,
+      "person_recall": 11.781,
+      "vehicle_recall": 45.084,
+      "tp": 21009,
+      "fp": 12943,
+      "gt": 66826,
+      "small_tp": 6354,
+      "small_gt": 44369,
+      "person_tp": 3226,
+      "person_gt": 27382,
+      "vehicle_tp": 17783,
+      "vehicle_gt": 39444,
+      "ignored": 409,
+      "fn": 45817.0,
+      "errors": 58760.0
+    },
+    "operating": {
+      "precision": 76.767,
+      "recall": 25.929,
+      "f1": 38.764,
+      "small_recall": 9.723,
+      "person_recall": 6.961,
+      "vehicle_recall": 39.096,
+      "tp": 17327,
+      "fp": 5244,
+      "gt": 66826,
+      "small_tp": 4314,
+      "small_gt": 44369,
+      "person_tp": 1906,
+      "person_gt": 27382,
+      "vehicle_tp": 15421,
+      "vehicle_gt": 39444,
+      "ignored": 148,
+      "fn": 49499.0,
+      "errors": 54743.0
+    },
+    "full_tiles": {
+      "precision": 68.207,
+      "recall": 38.579,
+      "f1": 49.283,
+      "small_recall": 22.824,
+      "person_recall": 13.852,
+      "vehicle_recall": 55.745,
+      "tp": 25781,
+      "fp": 12017,
+      "gt": 66826,
+      "small_tp": 10127,
+      "small_gt": 44369,
+      "person_tp": 3793,
+      "person_gt": 27382,
+      "vehicle_tp": 21988,
+      "vehicle_gt": 39444,
+      "ignored": 476,
+      "fn": 41045.0,
+      "errors": 53062.0
+    },
+    "priority_tiles": {
+      "precision": 73.777,
+      "recall": 31.223,
+      "f1": 43.877,
+      "small_recall": 15.583,
+      "person_recall": 11.0,
+      "vehicle_recall": 45.262,
+      "tp": 20865,
+      "fp": 7416,
+      "gt": 66826,
+      "small_tp": 6914,
+      "small_gt": 44369,
+      "person_tp": 3012,
+      "person_gt": 27382,
+      "vehicle_tp": 17853,
+      "vehicle_gt": 39444,
+      "ignored": 354,
+      "fn": 45961.0,
+      "errors": 53377.0
+    },
+    "uniform_expected": {
+      "precision": 74.241,
+      "recall": 28.459,
+      "f1": 41.145,
+      "small_recall": 12.343,
+      "person_recall": 8.339,
+      "vehicle_recall": 42.426,
+      "tp": 19017.800000000003,
+      "fp": 6598.6,
+      "gt": 66826.0,
+      "small_tp": 5476.6,
+      "small_gt": 44369.00000000001,
+      "person_tp": 2283.4,
+      "person_gt": 27382.000000000004,
+      "vehicle_tp": 16734.4,
+      "vehicle_gt": 39444.0,
+      "ignored": 213.60000000000002,
+      "fn": 47808.2,
+      "errors": 54406.8
+    }
+  },
+  "calls": {
+    "coco": 1610,
+    "aerial": 1610,
+    "operating": 1610,
+    "full_tiles": 4830,
+    "priority_tiles": 2254,
+    "uniform_expected": 2254
+  },
+  "review": {
+    "pct": 20,
+    "frames": 322,
+    "random": 20.0,
+    "risk": 38.86341632720165,
+    "count": 30.345432292713227,
+    "weak": 39.10454304659957,
+    "total_errors": 54743,
+    "covered": 21275,
+    "covered_fp": 1750,
+    "covered_fn": 19525,
+    "no_accepted_frames": 42,
+    "zero_box_errors": 761
+  },
+  "curve": [
+    {
+      "pct": 1,
+      "frames": 16,
+      "random": 0.9937888198757764,
+      "risk": 2.2121549787187402,
+      "count": 2.076977878450213,
+      "weak": 2.2194618490035256
+    },
+    {
+      "pct": 5,
+      "frames": 80,
+      "random": 4.968944099378882,
+      "risk": 10.309993971832016,
+      "count": 10.874449701331677,
+      "weak": 10.423250461246186
+    },
+    {
+      "pct": 10,
+      "frames": 161,
+      "random": 10.0,
+      "risk": 19.445408545384797,
+      "count": 17.441499369782438,
+      "weak": 22.775514677675684
+    },
+    {
+      "pct": 15,
+      "frames": 242,
+      "random": 15.031055900621118,
+      "risk": 29.67320022651298,
+      "count": 24.140072703359333,
+      "weak": 31.437809400288618
+    },
+    {
+      "pct": 20,
+      "frames": 322,
+      "random": 20.0,
+      "risk": 38.86341632720165,
+      "count": 30.345432292713227,
+      "weak": 39.10454304659957
+    },
+    {
+      "pct": 25,
+      "frames": 402,
+      "random": 24.96894409937888,
+      "risk": 46.11731180242223,
+      "count": 36.795572036607425,
+      "weak": 46.18855378769888
+    },
+    {
+      "pct": 30,
+      "frames": 483,
+      "random": 30.0,
+      "risk": 51.473247721169834,
+      "count": 41.3678461173118,
+      "weak": 51.493341614452994
+    },
+    {
+      "pct": 40,
+      "frames": 644,
+      "random": 40.0,
+      "risk": 61.39780428547942,
+      "count": 51.95002100725207,
+      "weak": 62.00792795425899
+    },
+    {
+      "pct": 50,
+      "frames": 805,
+      "random": 50.0,
+      "risk": 71.31688069707542,
+      "count": 60.816908097839,
+      "weak": 71.4849387136255
+    },
+    {
+      "pct": 60,
+      "frames": 966,
+      "random": 60.0,
+      "risk": 79.58277770673877,
+      "count": 69.68562190599711,
+      "weak": 79.65401969201542
+    },
+    {
+      "pct": 70,
+      "frames": 1127,
+      "random": 70.0,
+      "risk": 87.2020166961986,
+      "count": 76.78972654037959,
+      "weak": 87.72080448641836
+    },
+    {
+      "pct": 80,
+      "frames": 1288,
+      "random": 80.0,
+      "risk": 92.89772208318871,
+      "count": 84.80901667793142,
+      "weak": 93.3580549111302
+    },
+    {
+      "pct": 90,
+      "frames": 1449,
+      "random": 90.0,
+      "risk": 97.34395265148056,
+      "count": 93.17538315401056,
+      "weak": 97.49557020988985
+    },
+    {
+      "pct": 100,
+      "frames": 1610,
+      "random": 100.0,
+      "risk": 100.0,
+      "count": 100.0,
+      "weak": 100.0
+    }
+  ],
+  "ci": {
+    "sequences": 61,
+    "replicates": 1000,
+    "coverage": [
+      14.284246387666004,
+      80.82910143762673
+    ],
+    "vs_count_pp": [
+      -0.23117110863489354,
+      26.994273240414294
+    ],
+    "f1_delta_pp": [
+      21.02447760921292,
+      28.532307080135524
+    ]
+  },
+  "cpu_ms": {
+    "median": 36.1452,
+    "p95": 40.73664
+  },
+  "policy_sha256": "8146632f9f9ba764bb38c06f497e7d5ca9ab1aa003fd8eba35b08f225fae32a1"
+}

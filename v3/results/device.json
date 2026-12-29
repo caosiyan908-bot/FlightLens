@@ -1,0 +1,139 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "trt": "10.9.0.34",
+  "torch": "2.7.1+cu126",
+  "samples": 1610,
+  "batch": 1,
+  "cpu_threads": 4,
+  "thresholds": [
+    0.43,
+    0.38
+  ],
+  "model_sha256": "7dd1f75c07ec8e161f9706adf3e676511354fe4671d6d903c80578546510ba28",
+  "cpu": {
+    "precision": 76.767,
+    "recall": 25.929,
+    "f1": 38.764,
+    "small_recall": 9.723,
+    "person_recall": 6.961,
+    "vehicle_recall": 39.096,
+    "tp": 17327,
+    "fp": 5244,
+    "gt": 66826,
+    "small_tp": 4314,
+    "small_gt": 44369,
+    "person_tp": 1906,
+    "person_gt": 27382,
+    "vehicle_tp": 15421,
+    "vehicle_gt": 39444,
+    "ignored": 148,
+    "total_ms": {
+      "median": 31.6456,
+      "p95": 36.1161,
+      "mean": 32.074
+    },
+    "postdecode_ms": {
+      "median": 26.5089,
+      "p95": 28.8512,
+      "mean": 26.656
+    },
+    "decode_ms": {
+      "median": 4.9033,
+      "p95": 9.5626,
+      "mean": 5.418
+    }
+  },
+  "fp32": {
+    "precision": 76.767,
+    "recall": 25.929,
+    "f1": 38.764,
+    "small_recall": 9.723,
+    "person_recall": 6.961,
+    "vehicle_recall": 39.096,
+    "tp": 17327,
+    "fp": 5244,
+    "gt": 66826,
+    "small_tp": 4314,
+    "small_gt": 44369,
+    "person_tp": 1906,
+    "person_gt": 27382,
+    "vehicle_tp": 15421,
+    "vehicle_gt": 39444,
+    "ignored": 148,
+    "total_ms": {
+      "median": 7.0739,
+      "p95": 11.4828,
+      "mean": 7.5206
+    },
+    "postdecode_ms": {
+      "median": 3.2661,
+      "p95": 4.7054,
+      "mean": 3.5172
+    },
+    "decode_ms": {
+      "median": 3.6555,
+      "p95": 7.1724,
+      "mean": 4.0034
+    },
+    "init_s": 0.1566,
+    "engine_ms": {
+      "median": 2.8908,
+      "p95": 4.9166,
+      "mean": 3.1873
+    },
+    "preprocess_max_diff": 1.1920928955078125e-07,
+    "regions": 60,
+    "f1_delta_pp": 0.0,
+    "latency_ratio": 4.474,
+    "changed_count_frames": 0,
+    "passed": true,
+    "plan_sha256": "c8b89abe96ed077d424f9aba2b0ff2962e126ff7a088a12de187e9caac88d770"
+  },
+  "fp16": {
+    "precision": 76.617,
+    "recall": 25.963,
+    "f1": 38.784,
+    "small_recall": 9.737,
+    "person_recall": 6.975,
+    "vehicle_recall": 39.144,
+    "tp": 17350,
+    "fp": 5295,
+    "gt": 66826,
+    "small_tp": 4320,
+    "small_gt": 44369,
+    "person_tp": 1910,
+    "person_gt": 27382,
+    "vehicle_tp": 15440,
+    "vehicle_gt": 39444,
+    "ignored": 148,
+    "total_ms": {
+      "median": 6.7532,
+      "p95": 10.5578,
+      "mean": 7.0943
+    },
+    "postdecode_ms": {
+      "median": 3.1409,
+      "p95": 4.3905,
+      "mean": 3.187
+    },
+    "decode_ms": {
+      "median": 3.6346,
+      "p95": 6.9141,
+      "mean": 3.9073
+    },
+    "init_s": 0.0627,
+    "engine_ms": {
+      "median": 2.1172,
+      "p95": 3.7234,
+      "mean": 2.2701
+    },
+    "preprocess_max_diff": 1.1920928955078125e-07,
+    "regions": 60,
+    "f1_delta_pp": 0.02,
+    "latency_ratio": 4.686,
+    "changed_count_frames": 112,
+    "passed": true,
+    "plan_sha256": "c4137bfbfd9606a7d3785efe220f90d8222152307df1cf5034befb221335a483"
+  },
+  "policy_sha256": "8146632f9f9ba764bb38c06f497e7d5ca9ab1aa003fd8eba35b08f225fae32a1"
+}

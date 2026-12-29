@@ -1,0 +1,93 @@
+{
+  "runs": [
+    {
+      "split": "test",
+      "side": 640,
+      "frames": 1610,
+      "seconds": 40.496,
+      "batch": 4,
+      "fp16": true,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.7.1+cu126",
+      "ultralytics": "8.3.168",
+      "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05"
+    },
+    {
+      "split": "test",
+      "side": 1600,
+      "frames": 1610,
+      "seconds": 38.961,
+      "batch": 4,
+      "fp16": true,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "torch": "2.7.1+cu126",
+      "ultralytics": "8.3.168",
+      "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05"
+    }
+  ],
+  "profiles": {
+    "base": {
+      "tp": 21017,
+      "fp": 13045,
+      "gt": 66826,
+      "small_tp": 6347,
+      "small_gt": 44369,
+      "person_tp": 3220,
+      "person_gt": 27382,
+      "vehicle_tp": 17797,
+      "vehicle_gt": 39444,
+      "ignored": 414,
+      "boxes": 34476,
+      "precision": 61.702,
+      "recall": 31.45,
+      "f1": 41.664,
+      "small_recall": 14.305,
+      "person_recall": 11.76,
+      "vehicle_recall": 45.12,
+      "empty": 13,
+      "fn": 45809
+    },
+    "standard": {
+      "tp": 32519,
+      "fp": 20998,
+      "gt": 66826,
+      "small_tp": 15923,
+      "small_gt": 44369,
+      "person_tp": 7060,
+      "person_gt": 27382,
+      "vehicle_tp": 25459,
+      "vehicle_gt": 39444,
+      "ignored": 1439,
+      "boxes": 54956,
+      "precision": 60.764,
+      "recall": 48.662,
+      "f1": 54.044,
+      "small_recall": 35.888,
+      "person_recall": 25.783,
+      "vehicle_recall": 64.545,
+      "empty": 1,
+      "fn": 34307
+    },
+    "precise": {
+      "tp": 23658,
+      "fp": 4265,
+      "gt": 66826,
+      "small_tp": 9621,
+      "small_gt": 44369,
+      "person_tp": 2754,
+      "person_gt": 27382,
+      "vehicle_tp": 20904,
+      "vehicle_gt": 39444,
+      "ignored": 246,
+      "boxes": 28169,
+      "precision": 84.726,
+      "recall": 35.402,
+      "f1": 49.938,
+      "small_recall": 21.684,
+      "person_recall": 10.058,
+      "vehicle_recall": 52.997,
+      "empty": 25,
+      "fn": 43168
+    }
+  }
+}

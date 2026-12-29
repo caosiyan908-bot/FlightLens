@@ -1,0 +1,59 @@
+{
+  "thresholds": [
+    {
+      "conf": 0.43,
+      "tp": 1903,
+      "precision": 0.8560503823661718,
+      "feasible": true
+    },
+    {
+      "conf": 0.38,
+      "tp": 9467,
+      "precision": 0.8524988743809095,
+      "feasible": true
+    }
+  ],
+  "target_precision": 0.85,
+  "policy_sha256": "8146632f9f9ba764bb38c06f497e7d5ca9ab1aa003fd8eba35b08f225fae32a1",
+  "detector_sha256": "7dd1f75c07ec8e161f9706adf3e676511354fe4671d6d903c80578546510ba28",
+  "validation_frames": 548,
+  "portable_evaluation_matches_sklearn": true,
+  "feature_importance": {
+    "all_count": 0.11970581122955283,
+    "all_weak": 0.08724407470070727,
+    "all_tiny_weak": 0.07006462313062516,
+    "all_low": 0.08052919589917383,
+    "all_good": 0.0036300715077889657,
+    "all_tiny": 0.07962973126801584,
+    "all_small": 0.17000900425026633,
+    "all_span": 0.0026614429834839683,
+    "all_score": 0.0037620753773471758,
+    "all_ambiguity": 0.053972155696739584,
+    "all_density": 0.15150230432222503,
+    "all_spread": 0.0030943188848598646,
+    "person_count": 0.007542162514572243,
+    "person_weak": 0.004234106680004766,
+    "person_tiny_weak": 0.0038932867215374857,
+    "person_low": 0.0043696266661613125,
+    "person_good": 0.0032746917352723514,
+    "person_tiny": 0.0063491357728393824,
+    "person_small": 0.0041690688714176504,
+    "person_span": 0.004391407278168022,
+    "person_score": 0.0027167512762702357,
+    "person_ambiguity": 0.005119160688050518,
+    "person_density": 0.012692609474757775,
+    "person_spread": 0.002351038411121439,
+    "vehicle_count": 0.0056595937727432636,
+    "vehicle_weak": 0.008334206478901792,
+    "vehicle_tiny_weak": 0.020458748135744848,
+    "vehicle_low": 0.003107832019273354,
+    "vehicle_good": 0.004276798217064888,
+    "vehicle_tiny": 0.024544795860906035,
+    "vehicle_small": 0.007451510438663441,
+    "vehicle_span": 0.004372160150123356,
+    "vehicle_score": 0.0019605423635456008,
+    "vehicle_ambiguity": 0.008881484140821244,
+    "vehicle_density": 0.019684616187057632,
+    "vehicle_spread": 0.004359856894195641
+  }
+}

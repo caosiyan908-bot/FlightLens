@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>FlightLens · 航拍影像复核</title>
+<style>{{STYLE}}</style></head>
+<body>
+<header>
+ <div class="brand"><svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#59e0c4" stroke-width="2.6"><path d="M2 10V3h7M19 3h7v7M2 18v7h7M19 25h7v-7M8 17l6-10 6 10-6-2z"/></svg>FlightLens</div>
+ <nav><button id="tabCases">补扫对比</button><button id="tabQueue" class="active">影像复核</button><button id="tabStudy">评测与抽检预算</button></nav>
+ <span class="space"></span><span id="source"></span>
+ <button id="download">导出已复核项 ↓</button>
+</header>
+<section id="cases" hidden>
+ <div class="line"><div><small>VISDRONE　 /　局部补扫回放</small><h2>同一张航拍图，再看两块区域</h2></div>
+ <div class="controls" id="scenes"></div></div>
+ <div id="compare"><canvas id="split"></canvas>
+ <b class="tag left">整图初筛</b><b class="tag right">局部补扫后</b>
+ <span id="knob">‹　›</span><input type="range" min="0" max="100" value="48" id="wipe" aria-label="左右滑动对比"></div>
+ <div class="line result"><div id="delta"></div><button class="primary" id="inspect">复核原图 →</button></div>
+ <div class="line foot"><span><i class="square auto"></i>正确检出　<i class="square" style="border-color:#e63371"></i>误报　<i class="square" style="border-color:#f3ae35;border-style:dashed"></i>漏检　</span><span id="caseNote"></span></div>
+</section>
+<main id="queue">
+ <aside><div class="asideTop"><div class="line"><b>复核队列</b><span id="done"></span></div>
+ <div class="meter"><i id="progress"></i></div>
+ <div class="line"><select id="filter"><option value="all">全部影像</option><option value="todo">待复核</option><option value="ok">已完成</option></select>
+ <select id="sort" title="在当前复核包内排序"><option value="risk">模型风险 ↓</option><option value="weak">弱候选数 ↓</option><option value="boxes">框数 ↓</option></select></div></div>
+ <div id="list"></div></aside>
+ <article>
+ <div class="top"><div><small id="rank"></small><h2 id="name"></h2></div>
+ <span class="space"></span><button id="prev" title="上一张 (←)">←</button><button id="next" title="下一张 (→)">→</button>
+ <button class="primary" id="finish">完成复核 ✓</button></div>
+ <div class="tools">
+ <button id="pick" class="active">选择</button><button id="human">＋ 行人</button><button id="car">＋ 车辆</button>
+ <span class="divider"></span><button id="change" disabled>改类别</button><button id="remove" disabled>删框</button><button id="undo" disabled>撤回</button>
+ <span class="space"></span><button id="minus">−</button><button id="fit">适应</button><button id="plus">＋</button>
+ </div>
+ <div id="stage"><canvas id="screen"></canvas></div>
+ <div class="bottom">
+ <span><i class="square person"></i>行人 <b id="pc"></b></span><span><i class="square auto"></i>车辆 <b id="vc"></b></span>
+ <span class="space"></span>
+ <label><input id="show" type="checkbox" checked>显示检测框</label>
+ <label id="truthLabel"><input id="truth" type="checkbox">对照标注</label>
+ </div>
+ <div class="notes"><div id="advice"></div><div id="explain"></div></div>
+ </article>
+</main>
+<section id="study" hidden></section>
+<div id="toast" role="status"></div>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>{{CODE}}</script>
+</body></html>

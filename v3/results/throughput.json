@@ -1,0 +1,41 @@
+{
+  "images": 1610,
+  "backend": "fp16",
+  "rounds": [
+    {
+      "workers": 0,
+      "seconds": 12.04858,
+      "fps": 133.626
+    },
+    {
+      "workers": 2,
+      "seconds": 5.27856,
+      "fps": 305.007
+    },
+    {
+      "workers": 2,
+      "seconds": 5.1286,
+      "fps": 313.926
+    },
+    {
+      "workers": 0,
+      "seconds": 11.50617,
+      "fps": 139.925
+    },
+    {
+      "workers": 0,
+      "seconds": 11.76862,
+      "fps": 136.804
+    },
+    {
+      "workers": 2,
+      "seconds": 5.11401,
+      "fps": 314.822
+    }
+  ],
+  "serial": 136.804,
+  "bounded": 313.926,
+  "speedup": 2.2947,
+  "raw_outputs_match": true,
+  "sha256": "9ae76d1f43c3df8d7c7d0aa89b9462e225d3f4e10bcbb7584777ede7d31f9056"
+}

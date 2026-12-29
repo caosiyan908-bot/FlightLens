@@ -1,0 +1,18 @@
+{
+  "selected": 322,
+  "additional_calls": 644,
+  "raw_replay_exact_match": true,
+  "rerun_seconds": 19.227,
+  "sparse": {
+    "precision": 73.777,
+    "recall": 31.223,
+    "f1": 43.877,
+    "small_recall": 15.583,
+    "person_recall": 11.0,
+    "vehicle_recall": 45.262
+  },
+  "single_precision": 76.767,
+  "required_precision": 85.0,
+  "validation_goal_met_on_test": false,
+  "sparse_goal_met_on_test": false
+}

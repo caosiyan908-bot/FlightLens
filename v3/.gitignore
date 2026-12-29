@@ -1,0 +1,15 @@
+bin/
+models/
+batches/
+投递材料/
+*.zip
+*.pdf
+*.docx
+*.pt
+*.engine
+*.dll
+*.exe
+*.jsonl
+results/schedule.txt
+__pycache__/
+*.pyc

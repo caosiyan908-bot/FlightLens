@@ -1,0 +1,66 @@
+{
+  "sample": 100,
+  "selection": "reserve[:100]",
+  "packets": 5,
+  "records": [
+    {
+      "backend": "cpu",
+      "total_s": 7.134,
+      "f1": 42.175,
+      "passes": 140
+    },
+    {
+      "backend": "fp16",
+      "total_s": 4.709,
+      "f1": 42.231,
+      "passes": 140
+    },
+    {
+      "backend": "baseline",
+      "total_s": 7.834,
+      "f1": 42.231,
+      "passes": 140
+    },
+    {
+      "backend": "baseline",
+      "total_s": 7.982,
+      "f1": 42.231,
+      "passes": 140
+    },
+    {
+      "backend": "fp16",
+      "total_s": 4.67,
+      "f1": 42.231,
+      "passes": 140
+    },
+    {
+      "backend": "cpu",
+      "total_s": 5.945,
+      "f1": 42.175,
+      "passes": 140
+    },
+    {
+      "backend": "fp16",
+      "total_s": 4.565,
+      "f1": 42.231,
+      "passes": 140
+    },
+    {
+      "backend": "cpu",
+      "total_s": 5.955,
+      "f1": 42.175,
+      "passes": 140
+    },
+    {
+      "backend": "baseline",
+      "total_s": 8.133,
+      "f1": 42.231,
+      "passes": 140
+    }
+  ],
+  "median": {
+    "cpu": 5.955,
+    "fp16": 4.67,
+    "baseline": 7.982
+  }
+}

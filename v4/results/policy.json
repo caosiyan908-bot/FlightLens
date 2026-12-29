@@ -1,0 +1,177 @@
+{
+  "size": 1600,
+  "profiles": {
+    "standard": [
+      0.25,
+      0.25
+    ],
+    "precise": [
+      0.56,
+      0.52
+    ]
+  },
+  "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05",
+  "grid": [
+    {
+      "run": {
+        "split": "val",
+        "side": 640,
+        "frames": 548,
+        "seconds": 12.829,
+        "batch": 4,
+        "fp16": true,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.7.1+cu126",
+        "ultralytics": "8.3.168",
+        "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05"
+      },
+      "metrics": {
+        "tp": 13970,
+        "fp": 5701,
+        "gt": 31009,
+        "small_tp": 5728,
+        "small_gt": 20620,
+        "person_tp": 3405,
+        "person_gt": 13969,
+        "vehicle_tp": 10565,
+        "vehicle_gt": 17040,
+        "ignored": 444,
+        "boxes": 20115,
+        "precision": 71.018,
+        "recall": 45.051,
+        "f1": 55.13,
+        "small_recall": 27.779,
+        "person_recall": 24.375,
+        "vehicle_recall": 62.001,
+        "empty": 0,
+        "fn": 17039
+      }
+    },
+    {
+      "run": {
+        "split": "val",
+        "side": 1280,
+        "frames": 548,
+        "seconds": 8.661,
+        "batch": 4,
+        "fp16": true,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.7.1+cu126",
+        "ultralytics": "8.3.168",
+        "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05"
+      },
+      "metrics": {
+        "tp": 18730,
+        "fp": 6025,
+        "gt": 31009,
+        "small_tp": 9896,
+        "small_gt": 20620,
+        "person_tp": 5904,
+        "person_gt": 13969,
+        "vehicle_tp": 12826,
+        "vehicle_gt": 17040,
+        "ignored": 1237,
+        "boxes": 25992,
+        "precision": 75.661,
+        "recall": 60.402,
+        "f1": 67.176,
+        "small_recall": 47.992,
+        "person_recall": 42.265,
+        "vehicle_recall": 75.27,
+        "empty": 0,
+        "fn": 12279
+      }
+    },
+    {
+      "run": {
+        "split": "val",
+        "side": 1600,
+        "frames": 548,
+        "seconds": 12.449,
+        "batch": 4,
+        "fp16": true,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.7.1+cu126",
+        "ultralytics": "8.3.168",
+        "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05"
+      },
+      "metrics": {
+        "tp": 19359,
+        "fp": 6577,
+        "gt": 31009,
+        "small_tp": 10629,
+        "small_gt": 20620,
+        "person_tp": 6310,
+        "person_gt": 13969,
+        "vehicle_tp": 13049,
+        "vehicle_gt": 17040,
+        "ignored": 1570,
+        "boxes": 27506,
+        "precision": 74.641,
+        "recall": 62.43,
+        "f1": 67.992,
+        "small_recall": 51.547,
+        "person_recall": 45.171,
+        "vehicle_recall": 76.579,
+        "empty": 0,
+        "fn": 11650
+      }
+    },
+    {
+      "run": {
+        "split": "val",
+        "side": 1920,
+        "frames": 548,
+        "seconds": 16.876,
+        "batch": 4,
+        "fp16": true,
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "torch": "2.7.1+cu126",
+        "ultralytics": "8.3.168",
+        "checkpoint": "1d9e6f18af712bc914eb35e1a9b0d6790caa753d3f30389cea7cff77ca790e05"
+      },
+      "metrics": {
+        "tp": 19248,
+        "fp": 7343,
+        "gt": 31009,
+        "small_tp": 10701,
+        "small_gt": 20620,
+        "person_tp": 6320,
+        "person_gt": 13969,
+        "vehicle_tp": 12928,
+        "vehicle_gt": 17040,
+        "ignored": 1668,
+        "boxes": 28259,
+        "precision": 72.385,
+        "recall": 62.072,
+        "f1": 66.833,
+        "small_recall": 51.896,
+        "person_recall": 45.243,
+        "vehicle_recall": 75.869,
+        "empty": 0,
+        "fn": 11761
+      }
+    }
+  ],
+  "precise_val": {
+    "tp": 13444,
+    "fp": 1149,
+    "gt": 31009,
+    "small_tp": 5862,
+    "small_gt": 20620,
+    "person_tp": 2458,
+    "person_gt": 13969,
+    "vehicle_tp": 10986,
+    "vehicle_gt": 17040,
+    "ignored": 246,
+    "boxes": 14839,
+    "precision": 92.126,
+    "recall": 43.355,
+    "f1": 58.962,
+    "small_recall": 28.429,
+    "person_recall": 17.596,
+    "vehicle_recall": 64.472,
+    "empty": 4,
+    "fn": 17565
+  }
+}

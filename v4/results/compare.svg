@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="288" viewBox="0 0 960 288">
+<rect width="960" height="288" rx="14" fill="#10293c"/>
+<g font-family="Arial,sans-serif" fill="#e8f2f5">
+<text x="32" y="43" font-size="24" font-weight="bold">FlightLens</text>
+<text x="925" y="42" text-anchor="end" font-size="16">VisDrone test-dev  /  1,610 images  /  IoU 0.50</text>
+<text x="32" y="92" font-size="19" font-weight="bold">Small object recall</text>
+<text x="32" y="132" font-size="15">640</text>
+<rect x="104" y="120" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="104" y="120" width="18.883" height="12" rx="4" fill="#91a4b9"/>
+<text x="303" y="132" text-anchor="end" font-size="16">14.30%</text>
+<text x="32" y="171" font-size="15">1600</text>
+<rect x="104" y="159" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="104" y="159" width="47.372" height="12" rx="4" fill="#5cdec7"/>
+<text x="303" y="171" text-anchor="end" font-size="16">35.89%</text>
+<text x="32" y="210" font-size="15">1600 HC</text>
+<rect x="104" y="198" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="104" y="198" width="28.623" height="12" rx="4" fill="#8dbafa"/>
+<text x="303" y="210" text-anchor="end" font-size="16">21.68%</text>
+<text x="345" y="92" font-size="19" font-weight="bold">Precision</text>
+<text x="345" y="132" font-size="15">640</text>
+<rect x="417" y="120" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="417" y="120" width="81.447" height="12" rx="4" fill="#91a4b9"/>
+<text x="616" y="132" text-anchor="end" font-size="16">61.70%</text>
+<text x="345" y="171" font-size="15">1600</text>
+<rect x="417" y="159" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="417" y="159" width="80.208" height="12" rx="4" fill="#5cdec7"/>
+<text x="616" y="171" text-anchor="end" font-size="16">60.76%</text>
+<text x="345" y="210" font-size="15">1600 HC</text>
+<rect x="417" y="198" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="417" y="198" width="111.838" height="12" rx="4" fill="#8dbafa"/>
+<text x="616" y="210" text-anchor="end" font-size="16">84.73%</text>
+<text x="660" y="92" font-size="19" font-weight="bold">F1 score</text>
+<text x="660" y="132" font-size="15">640</text>
+<rect x="732" y="120" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="732" y="120" width="54.996" height="12" rx="4" fill="#91a4b9"/>
+<text x="931" y="132" text-anchor="end" font-size="16">41.66%</text>
+<text x="660" y="171" font-size="15">1600</text>
+<rect x="732" y="159" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="732" y="159" width="71.338" height="12" rx="4" fill="#5cdec7"/>
+<text x="931" y="171" text-anchor="end" font-size="16">54.04%</text>
+<text x="660" y="210" font-size="15">1600 HC</text>
+<rect x="732" y="198" width="132" height="12" rx="4" fill="#254056"/>
+<rect x="732" y="198" width="65.918" height="12" rx="4" fill="#8dbafa"/>
+<text x="931" y="210" text-anchor="end" font-size="16">49.94%</text>
+<text x="32" y="260" fill="#b3c9d6" font-size="15">Same YOLO11n checkpoint   /   640 and 1600 at 0.25   /   HC = higher cutoffs for person (0.56) and vehicle (0.52)</text></g></svg>

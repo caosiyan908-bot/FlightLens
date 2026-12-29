@@ -1,0 +1,12 @@
+# Windows / Python 3.11
+numpy==2.0.1
+opencv-python==4.11.0.86
+scikit-learn==1.7.1
+torch==2.7.1
+torchvision==0.22.1
+ultralytics==8.3.168
+onnx==1.17.0
+onnxruntime==1.21.1
+protobuf==5.29.5
+
+Pillow>=10.0

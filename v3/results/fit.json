@@ -1,0 +1,16 @@
+{
+  "images": 548,
+  "pairs": 3288,
+  "group_count": 76,
+  "group_folds": 5,
+  "unseen_pair_mae": [
+    2.4974371149335415,
+    1.6925400316629169
+  ],
+  "validation_only": true,
+  "source_sha": "3cc1af8ce4972dc77fb518b53f43726197dcdb0a6762aa9319bba02af5a81e80",
+  "detector": "7dd1f75c07ec8e161f9706adf3e676511354fe4671d6d903c80578546510ba28",
+  "policy": "8146632f9f9ba764bb38c06f497e7d5ca9ab1aa003fd8eba35b08f225fae32a1",
+  "gain_sha": "0c49cc9e9e80dff951b3370a984493f820e7e095ceae2ef64b08e8f68a2d33b2",
+  "export_equivalence": true
+}
